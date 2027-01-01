@@ -2,7 +2,7 @@
 
 I'm building [ScopeDB](https://www.scopedb.io/) during the day as its co-founder.
 
-I help open-source communities grow and serve as a Board Director and Incubator Mentor at the Apache Software Foundation (ASF).
+I help open-source communities grow and serve as a Board Director, VP of Legal Affairs, and Incubator Mentor at the Apache Software Foundation (ASF).
 
 [Blog](https://www.tisonkun.org/) · [GitHub Sponsors](https://github.com/sponsors/tisonkun)
 
@@ -12,7 +12,7 @@ I help open-source communities grow and serve as a Board Director and Incubator 
 
 [FastLabs](https://github.com/fast/) brings together our work on fast Rust crates, from tracing and logging to error handling.
 
-My Apache work focuses on Rust infrastructure: [Apache Asyncband (incubating)](https://github.com/apache/asyncband) for async coordination, [Apache DataSketches for Rust](https://github.com/apache/datasketches-rust) for streaming sketches, and [Apache OpenDAL](https://github.com/apache/opendal) for unified data access.
+My Apache work focuses on Rust infrastructure: [Apache Asyncband](https://github.com/apache/asyncband) for async coordination, [Apache DataSketches for Rust](https://github.com/apache/datasketches-rust) for streaming sketches, and [Apache OpenDAL](https://github.com/apache/opendal) for unified data access.
 
 ## Writing
 
@@ -49,7 +49,7 @@ Projects I mentor or have mentored:
 | Project | Mentoring since | Status |
 | --- | --- | --- |
 | [Apache Answer](https://answer.apache.org) | 2023-10 | Graduated 2024-12 |
-| [Apache Asyncband](https://github.com/apache/asyncband) | 2026-08 | Incubating |
+| [Apache Asyncband](https://github.com/apache/asyncband) | 2026-08 | [Graduated 2026-12](https://www.tisonkun.io/posts/apache-asyncband-graduation/) |
 | [Apache Casbin](https://github.com/apache/casbin) | 2026-02 | Incubating |
 | [Apache Fesod](https://github.com/apache/fesod) | 2025-09 | Graduated 2026-11 |
 | [Apache Fluss](https://github.com/apache/fluss) | 2025-06 | Graduated 2026-07 |
@@ -57,6 +57,7 @@ Projects I mentor or have mentored:
 | [Apache GraphAr](https://github.com/apache/incubator-graphar) | 2024-03 | Incubating |
 | [Apache Iggy](https://github.com/apache/iggy) | 2025-02 | Graduated 2026-08 |
 | [Apache Kvrocks](https://github.com/apache/kvrocks) | 2022-04 | [Graduated 2023-06](https://www.tisonkun.org/2023/06/28/kvrocks-graduate/) |
+| [Apache Luovell](https://github.com/apache/luovell) | 2026-12 | Incubating |
 | [Apache Maka](https://github.com/apache/maka) | 2026-08 | Incubating |
 | [Apache OpenDAL](https://github.com/apache/opendal) | 2023-02 | [Graduated 2024-01](https://tisonkun.io/posts/apache-opendal-graduation) |
 | [Apache Ossie](https://github.com/apache/ossie) | 2026-06 | Incubating |
@@ -73,6 +74,7 @@ Projects I maintain or have maintained:
 | [Apache DataSketches](https://datasketches.apache.org/) | Committer, PMC Member |
 | [Apache Flink](https://flink.apache.org/) | Committer |
 | [Apache InLong](https://inlong.apache.org/) | Committer, PMC Member |
+| [Apache Logging Services](https://logging.apache.org/) | Committer, PMC Member |
 | [Apache Pulsar](https://pulsar.apache.org/) | Committer, PMC Member |
 | [Apache Reqsign](https://github.com/apache/reqsign) | Committer, PMC Member |
 | [Apache STeVe](https://github.com/apache/steve) | Committer, PMC Member |
