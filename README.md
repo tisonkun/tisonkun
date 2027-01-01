@@ -49,7 +49,7 @@ Projects I mentor or have mentored:
 | Project | Mentoring since | Status |
 | --- | --- | --- |
 | [Apache Answer](https://answer.apache.org) | 2023-10 | Graduated 2024-12 |
-| [Apache Asyncband](https://github.com/apache/asyncband) | 2026-08 | [Graduated 2026-12](https://www.tisonkun.org/posts/asyncband-graduate/) |
+| [Apache Asyncband](https://github.com/apache/asyncband) | 2026-08 | [Graduated 2026-12](https://www.tisonkun.io/posts/apache-asyncband-graduation/) |
 | [Apache Casbin](https://github.com/apache/casbin) | 2026-02 | Incubating |
 | [Apache Fesod](https://github.com/apache/fesod) | 2025-09 | Graduated 2026-11 |
 | [Apache Fluss](https://github.com/apache/fluss) | 2025-06 | Graduated 2026-07 |
@@ -59,7 +59,6 @@ Projects I mentor or have mentored:
 | [Apache Kvrocks](https://github.com/apache/kvrocks) | 2022-04 | [Graduated 2023-06](https://www.tisonkun.org/2023/06/28/kvrocks-graduate/) |
 | [Apache Luovell](https://github.com/apache/luovell) | 2026-12 | Incubating |
 | [Apache Maka](https://github.com/apache/maka) | 2026-08 | Incubating |
-| [Apache OAR](https://github.com/oarstack/oar) | 2026-12 | Incubating |
 | [Apache OpenDAL](https://github.com/apache/opendal) | 2023-02 | [Graduated 2024-01](https://tisonkun.io/posts/apache-opendal-graduation) |
 | [Apache Ossie](https://github.com/apache/ossie) | 2026-06 | Incubating |
 | [Apache StreamPark](https://streampark.apache.org) | 2022-09 | Graduated 2025-01 |
